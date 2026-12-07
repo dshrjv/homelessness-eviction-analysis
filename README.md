@@ -68,7 +68,7 @@ This project demonstrates the application of statistical modeling and hypothesis
 
 The complete statistical analysis, SAS outputs,
 visualizations, and interpretations are available
-in the [Project Report](project-report.pdf).
+in the [Project Report](RajivReport.pdf).
 
 This report represents my individual contributions
 to a graduate-level Statistical Modeling group
