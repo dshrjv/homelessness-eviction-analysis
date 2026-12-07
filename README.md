@@ -64,6 +64,16 @@ The results demonstrate statistical associations rather than causal relationship
 ## Conclusion
 This project demonstrates the application of statistical modeling and hypothesis testing to real-world socioeconomic data. The analysis highlights the importance of evaluating model assumptions, interpreting statistical significance, and understanding the limitations of statistical models.
 
+## Project Report
+
+The complete statistical analysis, SAS outputs,
+visualizations, and interpretations are available
+in the [Project Report](project-report.pdf).
+
+This report represents my individual contributions
+to a graduate-level Statistical Modeling group
+project at the University of West Florida.
+
 ## Author
 Deesha Rajiv
 
